@@ -1,0 +1,108 @@
+body {
+  background-color: black;
+}
+
+#board {
+  display: grid;
+  grid-template: repeat(32, 10px) / repeat(32, 10px);
+  user-select: none;
+}
+
+.title {
+  color: white;
+}
+
+.buttons {
+  user-select: none;
+}
+
+/* 
+border-radius: px, %; for rounded corner.
+
+user_select: none; for not selecting the text.
+
+display: flex; property:
+justify-content aligns horizontally accepts:
+flex-start: align to left side of container.
+flex-end: Same but right 
+center: Centers items in a container :).
+space-between: Items display with equal spacing between them.
+space-around: Items display with equal spacing around them
+
+align-items aligns vertically accepts:
+flex-start: align to top of container.
+flex-end: align to bottom of container.
+center: Centers items in a container :).
+baseline: display at baseline of container.
+stretch: stretch to fit the container.
+
+flex-direction defines the direction items are placed in the container accepts:
+row: placed the same as the text direction.
+row-reverse:opposite to the text direction.
+column: Items are placed top to bottom.
+column-reverse: Items are bottom to top.
+
+Sometimes reverse is not enough. In this case we can apply order to individual items. By default, items have a value of 0, but we can use this property to set it to a positive or negative value (-2, -1, 0, 1, 2).
+Use the order property to reorder items.
+
+align-self accepts the same values as align-items and its for a specific item.
+
+flex-wrap accepts:
+nowrap: Every item is fit to a single line.
+wrap: Items wrap around to additional lines.
+wrap-reverse: wrap around to lines in reverse.
+
+The two flex-direction and flex-wrap are used so often together, the short property flex-flow created to combine them. accepts the value of the two properties separated by a space.
+For example, flex-flow: row wrap;
+
+align-content set how multiple lines are spaced apart from each other. takes:
+
+flex-start: packed at the top of a container.
+flex-end: packed at the bottom of a container.
+center: packed vertical center of a container.
+space-between: display with spacing between.
+space-around: display with spacing around.
+stretch: stretched to fit the container.
+This can be confusing, but align-content determines the spacing between lines, while align-items determines how the items as a whole are aligned within the container. When there is only one line, align-content has no effect.
+
+
+display: grid; property:
+grid-template-columns: 20% 20% 20% 20% 20%;
+to set five equal columns.
+or grid-template-columns: repeat(5, 20%)
+grid-template-rows: 20% 20% 20% 20% 20%;
+to set five equal rows.
+or grid-template-rows: repeat(5, 20%)
+you can put 100px or 4rem or 30% not just the percentages.
+
+grid-template-rows + grid-template-columns = grid-template, seperated with slash. like:
+grid-template: 50% 50% / 200px; two rows that are 50% and one column that is 200px.
+
+fr (fractions) which is only in grid layout, it split the screen equally. like: grid-template-column: 1fr 3fr; makes two line one is 1/4 the screen width and the other one is 3/4 the screen width.
+you can combine fr and rem or px. like:
+grid-template-column: 50px 1fr 1fr 1fr 50px;
+
+grid-column-start: move items in columns like: grid-column-start: 3; moves to the third column 
+
+grid-row-start: move items in rows like: grid-row-start: 5; moves to the fifth row
+
+grid-column-start by default will span exactly one column. extend the item across multiple columns by grid-column-end property. like:
+grid-column-start:1;
+grid-column-end:4;
+get the 1,2,3 columns.
+
+Instead of start and end positions, you can define it based on your desired column width using the span keyword. Keep in mind that span only works with positive values, but the other on top works with negative balues with no issues. like:
+grid-column-end: span 4; get the column and the three right to it (end = right, start = left)
+
+grid-column-start + grid-column-end combined = grid-column a property accept both values separated by a slash. like:
+grid-column: 2 / 5; get second column to fourth column 
+
+all of grid-column works for grid-row.
+
+grid-row + grid-column = grid-area. like:
+grid-area: 2(row-start) / 4(column-start) / 3(row-end) / 1(column-end);
+
+order is default from the source code (html) = 0, you can change this using order property. like:
+#red-box{order = 1} will make the red box the rightest (if there's no higher orders)
+
+*/
